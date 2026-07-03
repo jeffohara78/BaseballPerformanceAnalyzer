@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\bin\Debug\net8.0\BaseballPerformanceAnalyzer.exe
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\bin\Debug\net8.0\BaseballPerformanceAnalyzer.deps.json
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\bin\Debug\net8.0\BaseballPerformanceAnalyzer.runtimeconfig.json
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\bin\Debug\net8.0\BaseballPerformanceAnalyzer.dll
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\bin\Debug\net8.0\BaseballPerformanceAnalyzer.pdb
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.dll
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\refint\BaseballPerformanceAnalyzer.dll
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.pdb
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\BaseballPerformanceAnalyzer.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\BaseballPerformanceAnalyzer\BaseballPerformanceAnalyzer\obj\Debug\net8.0\ref\BaseballPerformanceAnalyzer.dll

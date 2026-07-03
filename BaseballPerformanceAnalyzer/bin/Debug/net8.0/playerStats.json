@@ -1,0 +1,36 @@
+[
+  {
+    "Id": 1,
+    "PlayerName": "Jalen Duran",
+    "TeamName": "Boston Red Sox",
+    "Opponent": "New York Mets",
+    "AtBats": 3,
+    "Hits": 2,
+    "Doubles": 0,
+    "Triples": 0,
+    "HomeRuns": 1,
+    "Walks": 0,
+    "HitByPitch": 0,
+    "SacrificeFlies": 0,
+    "RunsBattedIn": 1,
+    "RunsScored": 1,
+    "DateEntered": "2026-07-03T14:58:55.1940911-07:00"
+  },
+  {
+    "Id": 2,
+    "PlayerName": "Jarren Duran",
+    "TeamName": "Red Sox",
+    "Opponent": "New York Yankees",
+    "AtBats": 312,
+    "Hits": 61,
+    "Doubles": 9,
+    "Triples": 2,
+    "HomeRuns": 12,
+    "Walks": 21,
+    "HitByPitch": 0,
+    "SacrificeFlies": 0,
+    "RunsBattedIn": 39,
+    "RunsScored": 38,
+    "DateEntered": "2026-07-03T15:02:38.3269959-07:00"
+  }
+]
